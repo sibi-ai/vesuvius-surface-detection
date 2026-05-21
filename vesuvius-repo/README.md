@@ -1,7 +1,7 @@
 # Vesuvius Challenge — Surface Detection
 
 > **Competition:** [Vesuvius Challenge Surface Detection](https://www.kaggle.com/competitions/vesuvius-challenge-surface-detection) (Kaggle)
-> **Result:** 🥉 **Bronze Medal** | Validation Dice Score **0.8607**
+> **Result:** | Validation Dice Score **0.8607**
 > **Author:** Haseeb Ahmad | [kaggle.com/hasib007](https://kaggle.com/hasib007)
 
 [![Kaggle](https://img.shields.io/badge/Kaggle-Expert-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/hasib007)
